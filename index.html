@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kochbaukasten</title>
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
+<link rel="icon" type="image/svg+xml" href="icon.svg">
+<link rel="manifest" href="site.webmanifest">
+<meta name="apple-mobile-web-app-title" content="Kochbaukasten">
+<meta name="theme-color" content="#faf9f4">
+<link rel="stylesheet" href="style.css">
+<script defer src="foods.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg">
+<symbol id="basket" viewBox="0 0 24 24"><path d="M2 9h20l-2.4 10.5a2 2 0 0 1-2 1.5H6.4a2 2 0 0 1-2-1.5L2 9Zm4 0 4-6m8 6-4-6m-5 10v4m6-4v4"/></symbol>
+<symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h1"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+<symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+<symbol id="fridge" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="19" rx="3"/><path d="M5 10h14M9 6v1m0 6v3M8 21v1m8-1v1"/></symbol>
+<symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></symbol>
+</svg>
+<header><div class="wrap">
+<a class="brand" href="./index.html">Kochbaukasten<span>.</span></a>
+<label><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="search" type="search" placeholder="Lebensmittel suchen" aria-label="Lebensmittel suchen"></label>
+<button id="basketButton" class="action" aria-haspopup="dialog"><svg><use href="#basket"/></svg><span>Einkaufsliste</span><b>0</b></button>
+</div></header>
+<main class="wrap">
+<nav aria-label="Kategorien"></nav>
+<section id="gridbox" aria-label="Lebensmittel"></section>
+<footer><a href="quellen.html">Bildnachweise &amp; Lizenzen</a><button id="info">Bewertung &amp; Aufbewahrung</button></footer>
+</main>
+<dialog id="recipe" aria-labelledby="recipeTitle"></dialog>
+<dialog id="shopping" aria-labelledby="listTitle"></dialog>
+<dialog id="infoDialog" aria-labelledby="hint">
+<form method="dialog"><button aria-label="Schliessen">×</button></form>
+<h2 id="hint">Gut zu wissen</h2>
+<h3>Nutri-Score · eigene Einschätzung</h3>
+<p>Die Buchstaben sind eine subjektive Orientierung für typische Portionen, kein offizieller Nutri-Score. A steht für besonders empfehlenswert, B für gut, C für massvoll geniessen, D für gelegentlich und E für selten. Gemüse, Ballaststoffe und Eiweiss zählen positiv, viel Salz, Zucker und gesättigtes Fett negativ. Rezept und Menge machen einen Unterschied.</p>
+<h3>Meal Prep bei höchstens 4 °C</h3>
+<p>Die Zeiten gelten ab Zubereitung für die beschriebene Variante, auch für angerührte Saucen und portionierte Extras. Sie sind vorsichtige Planungswerte. Bei Mischgerichten gilt die kürzeste Frist. Frühere Verbrauchsdaten und strengere Packungsangaben gehen vor.</p>
+<p>In flache, saubere Behälter portionieren, rasch abkühlen und abgedeckt innert 2 Stunden kühlen. <strong>Reis innert 1 Stunde kühlen und innert 24 Stunden essen.</strong> Warme Speisen nur einmal wieder aufwärmen, überall auf mindestens 74 °C. Garzeiten sind Richtwerte. Kerntemperatur mit einem Thermometer prüfen.</p>
+<p>Einige Varianten zeigen die Hauptzutat. Die Mengen beziehen sich auf eine Portion als Teil einer Mahlzeit. Reis, Getreide und trockene Hülsenfrüchte werden vor dem Kochen abgewogen.</p>
+<p><a href="https://www.food.gov.uk/safety-hygiene/cooking-your-food">Food Standards Agency · Reste</a> · <a href="https://www.food.gov.uk/sites/default/files/media/document/sfbb-chinese-05-cooking-04-rice_0.pdf">Reis</a> · <a href="https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures">FoodSafety.gov · Kerntemperaturen</a></p>
+</dialog>
+</body></html>

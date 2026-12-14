@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="pine" x2=".4" y2="1">
+      <stop stop-color="#285a45"/><stop offset="1" stop-color="#112f26"/>
+    </linearGradient>
+    <linearGradient id="porcelain" x2=".3" y2="1">
+      <stop stop-color="#fffef0"/><stop offset="1" stop-color="#ffe6bc"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#pine)" d="M0 0h512v512H0z"/>
+  <clipPath id="rim"><path d="M0 0h512v237H0z"/></clipPath>
+  <g clip-path="url(#rim)">
+  <g transform="rotate(-12 337 187)">
+    <rect x="268" y="117" width="135" height="137" rx="39" fill="#ffbd41"/>
+    <path d="M294 152q5-10 17-10h30" stroke="#ffe499" fill="none" stroke-width="14" stroke-linecap="round"/>
+  </g>
+  <path fill="#a6d75e" d="M260 149C243 80 176 80 155 87c8 54 48 84 105 62Z"/>
+  <path fill="#72bd66" d="M261 138C247 91 281 63 320 58c3 42-23 73-59 80Z"/>
+  <path fill="#ff6440" d="M104 253C91 185 157 130 214 155c55-11 110 47 85 98Z"/>
+  <path d="M132 218q6-22 26-32" stroke="#ffad79" stroke-width="15" fill="none" stroke-linecap="round"/>
+  </g>
+  <path fill="url(#porcelain)" d="M84 259h344q14 0 12 15c-9 66-51 110-117 130v9q0 13-13 13H202q-13 0-13-13v-9C123 384 81 340 72 274q-2-15 12-15Z"/>
+  <path d="M117 306q15 36 55 56" fill="none" stroke="#fff" stroke-width="17" stroke-linecap="round"/>
+</svg>

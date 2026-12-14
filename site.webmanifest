@@ -1,0 +1,14 @@
+{
+  "name": "Kochbaukasten",
+  "short_name": "Kochbaukasten",
+  "lang": "de-CH",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#faf9f4",
+  "background_color": "#faf9f4",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}
+  ]
+}
